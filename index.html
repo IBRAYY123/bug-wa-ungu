@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purple Bug WA</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #4b0082, #8a2be2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: #c084fc;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>⚡ Purple Bug WA</h1>
+  <p>Loading... 😹</p>
+  <button class="btn" onclick="goWA()">Masuk WhatsApp</button>
+</div>
+
+<script>
+function goWA(){
+  window.location.href = "https://wa.me/6283829244392";
+}
+
+setTimeout(goWA, 3000);
+</script>
+
+</body>
+</html>
